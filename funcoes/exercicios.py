@@ -8,8 +8,25 @@
 
 
 def calcular_desconto(preco: float, desconto: float) -> float:
-    valor_final = preco - (preco*desconto/100)
+    valor_final: float = preco - (preco*desconto/100)
     return valor_final
 
 calcular_desconto(100,15)
 # %%
+# Verificador de Palíndromos (Nível: Iniciante)
+# Escreva uma função chamada eh_palindromo que receba uma palavra ou frase (string)
+# e retorne True se ela for um palíndromo (lê-se igual de trás para frente) ou
+# False caso contrário.
+
+# Dica: Ignore espaços em branco e letras maiúsculas/minúsculas.
+
+# Exemplo de entrada: eh_palindromo("Ame a ema")
+
+# Saída esperada: True
+
+nome = 'ana'
+nome_novo = ''
+for i in nome:
+    nome_novo = i
+
+print(nome_novo)
