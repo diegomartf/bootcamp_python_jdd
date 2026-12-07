@@ -24,9 +24,16 @@ calcular_desconto(100,15)
 
 # Saída esperada: True
 
-nome = 'ana'
-nome_novo = ''
-for i in nome:
-    nome_novo = i
+def eh_palindromo(nome: str):
+    nome_padronizado = nome.lower().replace(" ", "")
+    nome_invertido = nome_padronizado[::-1]
 
-print(nome_novo)
+    if nome_invertido == nome_padronizado:
+        return True
+    else:
+        return False
+
+eh_palindromo('Ame a ema')
+
+
+# %%
